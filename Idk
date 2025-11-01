@@ -2,5 +2,5 @@ git init
 git add .
 git commit -m "Initial commit: Bunny care game"
 git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/bunnycaregame.git
+git remote add origin https://github.com/Ech0me/bunnycaregame.git
 git push -u origin main
